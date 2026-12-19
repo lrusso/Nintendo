@@ -7,16 +7,6 @@ A Nintendo emulator with mobile compatibility designed for running in pure JavaS
 - [Nintendo emulator](https://lrusso.github.io/Nintendo/Nintendo.htm)
 - [Demo booting a sample game](https://lrusso.github.io/Nintendo/Nintendo.htm?demo)
 
-## Screenshots:
-
-![alt screenshot1](https://lrusso.github.io/Nintendo/SCREENSHOT1.jpg)
-
-![alt screenshot2](https://lrusso.github.io/Nintendo/SCREENSHOT2.jpg)
-
-![alt screenshot3](https://lrusso.github.io/Nintendo/SCREENSHOT3.jpg)
-
-![alt screenshot4](https://lrusso.github.io/Nintendo/SCREENSHOT4.jpg)
-
 ## How to use it:
 
 Examples of loading local and online files can be found [here](https://github.com/lrusso/Nintendo/blob/main/Nintendo.htm#L162-L206) and [here](https://github.com/lrusso/Nintendo/blob/main/Nintendo.htm#L237-L276).
